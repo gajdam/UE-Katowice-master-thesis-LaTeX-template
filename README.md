@@ -156,8 +156,13 @@ Nie wymagają ręcznej edycji.
 Zawiera wszystkie źródła w formacie BibTeX/BibLaTeX.
 
 ### Cytowanie w tekście
+- Przypis:
 ```latex
 \parencite{klucz_z_bib}
+```
+- Jako część zdania:
+```latex
+\textcite{klucz_z_bib}
 ```
 
 ### Podział bibliografii
